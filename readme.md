@@ -6,7 +6,7 @@
 
 ### Full Stack Developer | AI Agent Engineer | DevOps Engineer
 
-📧 **ckbtamaldipnew@gmail.com** &nbsp;|&nbsp;📱 +8801876102054 &nbsp;|&nbsp; 🌍 Bangladesh
+📧 **ckbtamaldipnew@gmail.com** &nbsp;|&nbsp;📱 +8801876102054 &nbsp;|&nbsp; 🌍 Chittagong,Bangladesh
 
 <br/>
 
