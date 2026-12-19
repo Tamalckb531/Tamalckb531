@@ -1,17 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header" width="100%" alt="header" />
-
 <div align="center">
 
-<!-- Name: types left-to-right, with a waving hand on the right -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=40&duration=3500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=700&height=70&lines=Hi,+I'm+Tamal+Chakraborty" alt="Hi, I'm Tamal Chakraborty" align="middle" />
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="48" alt="waving hand" align="middle" />
+<img src="./banner.svg" width="100%" alt="Tamal Chakraborty - Full Stack Developer, AI Agent Engineer, DevOps Engineer (profile banner)" />
 
-<!-- Title: slightly smaller than the name -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=700&height=50&lines=Full+Stack+%7C+AI+Agent+%7C+DevOps" alt="Full Stack | AI Agent | DevOps" />
+# Hi, I'm Tamal Chakraborty 👋
+
+### Full Stack Developer | AI Agent Engineer | DevOps Engineer
+
+📧 **ckbtamaldipnew@gmail.com** &nbsp;|&nbsp;📱 +8801876102054 &nbsp;|&nbsp; 🌍 Bangladesh
 
 <br/>
 
-<!-- Product Hunt badges -->
 <a href="https://www.producthunt.com/products/rankdevs/launches/rankdevs?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-rankdevs" target="_blank" rel="noopener noreferrer"><img alt="RankDevs - Track, analyse and increase your programming activity | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=972003&amp;theme=light&amp;t=1794892277782"></a>
 &nbsp;&nbsp;&nbsp;
 <a href="https://www.producthunt.com/products/rankdevs/launches/rankdevs?embed=true&amp;utm_source=badge-top-post-badge&amp;utm_medium=badge&amp;utm_campaign=badge-rankdevs" target="_blank" rel="noopener noreferrer"><img alt="RankDevs - Track, analyse and increase your programming activity | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=972003&amp;theme=light&amp;period=daily&amp;t=1794892277782"></a>
@@ -32,18 +30,36 @@
 I've been programming for **4 years**, working across freelance, open-source and personal projects. My work ranges from applied products like **RankDevs** to a core deep learning library, **scalergrad**.
 
 - 🌍 Based in **Bangladesh**
-- 🧠 Currently learning **PyTorch**
-- 🤝 Open to collaborating on **agentic workflows, DevOps & cloud infrastructure, and core libraries**
 - ⚡ Guitarist 🎸, mathematician ➗, and chess lover ♟️
-- ✉️ Reach me at **ckbtamaldipnew@gmail.com**
+
+---
+
+## 🔭 Current Activities & Focus
+
+- 🚀 **Currently building:** [RankDevs](https://github.com/Tamalckb531/rankdevs), a platform to track, analyse and increase your programming activity
+- 🧮 **Currently building:** [scalergrad](https://github.com/Tamalckb531/scalergrad), a core deep learning library
+- 🌟 **Currently contributing to:** open source at [cal.com](https://github.com/calcom/cal.diy)
+- 🧠 **Currently learning:** PyTorch
+- 🎯 **Current focus:** agentic workflows (LangChain, LangGraph, Google ADK), DevOps & cloud infrastructure
+- 🤝 **Open to collaborating on:** agentic workflows, DevOps & cloud infrastructure, and core libraries
+
+---
+
+## 📫 Contact
+
+| Channel | Details |
+|---|---|
+| ✉️ Email | **ckbtamaldipnew@gmail.com** ([send a mail](mailto:ckbtamaldipnew@gmail.com)) |
+| 💼 LinkedIn | [linkedin.com/in/tamal-chakraborty-dip](https://linkedin.com/in/tamal-chakraborty-dip) |
+| 🐦 X (Twitter) | [@TamalCDip](https://x.com/TamalCDip) |
 
 ---
 
 ## 💻 Tech Stack
 
-<div align="center">
-
 ### 🗣️ Languages
+**C · C++ · Rust · Python · TypeScript · JavaScript · GraphQL · HTML5 · CSS3**
+
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
@@ -55,6 +71,8 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
 ### 🎨 Frontend
+**React · Next.js · Tailwind CSS · Redux · React Query · React Hook Form · SASS**
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -64,6 +82,8 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![SASS](https://img.shields.io/badge/SASS-hotpink?style=for-the-badge&logo=sass&logoColor=white)
 
 ### ⚙️ Backend
+**Node.js · Express.js · NestJS · tRPC · .NET · Socket.io · Apache Kafka · JWT**
+
 ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
@@ -74,6 +94,8 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
 ### 🗄️ Database
+**PostgreSQL · MySQL · MongoDB · Redis · Supabase · Cassandra · Elasticsearch**
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
@@ -83,6 +105,8 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
 ### ☁️ Cloud & DevOps
+**AWS · Google Cloud · DigitalOcean · Cloudflare · Docker · Kubernetes · GitHub Actions · Nginx · Apache · Vercel · Render · Heroku**
+
 ![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0167FF?style=for-the-badge&logo=digitalocean&logoColor=white)
@@ -97,6 +121,8 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
 
 ### 🤖 AI & Agents
+**LangChain · LangGraph · Google ADK · Pinecone · PyTorch · OpenAI · Gemini · Hugging Face · NumPy · Pandas · Matplotlib**
+
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Google ADK](https://img.shields.io/badge/Google_ADK-4285F4?style=for-the-badge&logo=google&logoColor=white)
@@ -110,6 +136,8 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
 ### 🧰 Tools
+**VS Code · Bash · Git · GitHub · Notion · Figma · Jest · Vitest · Cypress**
+
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
@@ -119,8 +147,6 @@ I've been programming for **4 years**, working across freelance, open-source and
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-252529?style=for-the-badge&logo=vitest&logoColor=FCC72B)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-
-</div>
 
 ---
 
@@ -149,15 +175,6 @@ I've been programming for **4 years**, working across freelance, open-source and
   </tr>
 </table>
 </div>
-
-<!--
-Optional: highlight 2-3 of your best merged PRs. Uncomment and fill in.
-
-| PR | What it did |
-|---|---|
-| [#0000 Short title](https://github.com/calcom/cal.com/pull/0000) | One-line impact |
-| [#0000 Short title](https://github.com/calcom/cal.com/pull/0000) | One-line impact |
--->
 
 ---
 
@@ -201,7 +218,3 @@ Optional: highlight 2-3 of your best merged PRs. Uncomment and fill in.
 <img src="https://streak-stats.demolab.com/?user=Tamalckb531&theme=tokyonight&hide_border=true" alt="streak" />
 
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer" />
